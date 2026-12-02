@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "description": "Official PELDRUN Provider Package catalog. Fetched remotely by PELDRUN instances via the PELDRUN_PROVIDER_CATALOG_URL environment variable.",
-  "updated_at": "2026-12-02T10:27:32+00:00",
+  "updated_at": "2026-12-02T10:41:06+00:00",
   "items": [
     {
       "id": "gigachat",
@@ -277,7 +277,7 @@
       "id": "huggingface",
       "name": "Hugging Face Inference Providers",
       "display_name": "Hugging Face",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Hugging Face Inference Providers route chat completions and text-to-image generation across 15+ inference providers (Together, Groq, Cerebras, Fal AI, Nscale, HF Inference, and more) through a single OpenAI-compatible endpoint. One token, one router, one bill.",
       "api_contract": "peldrun.llm.provider.v1",
       "transport": "native",
@@ -294,6 +294,7 @@
       "homepage": "https://huggingface.co/docs/inference-providers",
       "license": "MIT",
       "icon": "huggingface",
+      "brand_color": "#FFD21E",
       "tags": [
         "huggingface",
         "inference-providers",
@@ -468,8 +469,8 @@
         "workspace_access": false,
         "shell_execute": false
       },
-      "download_url": "https://github.com/peldrun-providers/peldrun-provider-huggingface/releases/download/v1.0.0/huggingface-1.0.0.zip",
-      "checksum_sha256": "43dba1bb7c38aa417086037b9763b0ae02ba840e0b5471b41a3edf7e00c74c8c",
+      "download_url": "https://github.com/peldrun-providers/peldrun-provider-huggingface/releases/download/v1.1.0/huggingface-1.1.0.zip",
+      "checksum_sha256": "e9abb94e1d908546fd368c4180158c0e2ad0b24e5dc5f4063c4caf72f8f8b2aa",
       "icon_type": "name"
     }
   ]
